@@ -1,0 +1,21 @@
+UNIVERSAL MEDIA CASTING PLAN
+Repository: alazar80/Applications
+Branch: main
+Status: plan only; implementation and device testing pending.
+
+Verified README context: Collection of APK and desktop app artifacts.
+
+Scope:
+Document casting compatibility per packaged app; do not claim the collection itself can cast. Inspect source availability and avoid modifying binaries.
+
+Common requirements:
+- Inspect actual source and dependencies before implementation.
+- Explicit user action; authorized content only.
+- Verify receiver capabilities, handle errors and disconnects.
+- Preserve existing architecture; no new branches or GitHub Actions.
+- Secure receiver-accessible content; do not assume local access.
+
+Two-minute start:
+Identify source repository links for each package.
+
+Reference: https://developers.google.com/cast/docs/overview
