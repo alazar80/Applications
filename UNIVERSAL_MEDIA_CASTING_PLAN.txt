@@ -1,0 +1,14 @@
+UNIVERSAL MEDIA CASTING PLAN
+Repository: alazar80/Applications
+Status: plan only; source inspection and receiver testing pending.
+
+Applicability: this repository contains application artifacts. Inspect source availability and identify actual media or presentation surfaces before proposing casting. Do not claim packaged binaries support casting or modify binaries for this plan.
+
+1. Inventory packages and source links.
+2. Identify authorized media or presentation surfaces.
+3. Assess platform and receiver support separately for each source project.
+4. Protect credentials and private content; require explicit user selection.
+5. Test discovery, playback, unsupported formats, disconnect and local fallback in the source project.
+6. Record evidence and defer unsupported cases.
+Two-minute start: locate a source repository for one packaged application.
+Reference: https://developers.google.com/cast/docs/overview
